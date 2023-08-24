@@ -1,0 +1,66 @@
+https://testng.org/doc/documentation-main.html
+https://testng.org/doc/index.html
+
+1 - Introduction
+
+unit testing (testing a class in isolation of the others)
+integration testing (testing entire systems made of several classes, several packages, application servers)
+
+Writing a test is typically a three-step process:
+
+	1. Write the business logic of your test and insert TestNG annotations in your code.
+	2. Add the information about your test (e.g. the class name, the groups you wish to run, etc...) in a testng.xml file or in build.xml.
+	3. Run TestNG
+	
+
+The concepts used:
+
+	1. A suite <suite> is represented by one XML file. It can contain one or more tests
+	2. A test <test> contain one or more TestNG classes. 
+	3. A TestNG class <class> is a Java class that contains at least one TestNG annotation, contain one or more test methods.
+	4. A test method is a Java method annotated by @Test in your source.
+	
+	
+	
+2 - Annotations
+
+TestNG can be configured by @BeforeXXX and @AfterXXX annotations 
+which allows to perform some Java logic before and after a certain point.
+
+@BeforeSuite
+@AfterSuite
+@BeforeTest
+@AfterTest
+@BeforeGroups
+@AfterGroups
+@BeforeClass
+@AfterClass
+@BeforeMethod
+@AfterMethod
+
+@DataProvider
+@Factory
+@Listeners
+@Parameters
+@Test
+
+
+
+3 - testng.xml
+
+4 - Running TestNG
+
+Command line - java org.testng.TestNG testng1.xml [testng2.xml testng3.xml ...]
+Eclipse
+
+
+5 - Test methods, Test classes and Test groups
+
+
+5.1 - Test methods
+Test methods are annotated with @Test
+
+
+5.2 - Test groups
+Groupings of test methods, you declare methods & groups belong to groups
+Groups are specified in your testng.xml file and can be found either under the <test> or <suite> tag.
