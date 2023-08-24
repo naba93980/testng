@@ -64,3 +64,67 @@ Test methods are annotated with @Test
 5.2 - Test groups
 Groupings of test methods, you declare methods & groups belong to groups
 Groups are specified in your testng.xml file and can be found either under the <test> or <suite> tag.
+
+5.3 - Groups of groups
+
+5.4 - Exclusion groups
+
+5.5 - Partial groups
+
+5.6 - Parameters
+
+	5.6.1 - Parameters from testng.xml
+
+	There are three ways to set these parameters
+
+	1. The testng.xml file.
+	2. Programmatically
+	3. Java system properties
+
+        The @Parameters annotation can be placed at the following locations:
+
+	1. On any method that already has a @Test, @Before/After or @Factory annotation.
+	2. On at most one constructor of your test class.  
+
+	The order of precendence (lowest to highest) in terms of resolving values for parameters with same names is <suite> --> <test> --> <class> --> <methods>
+
+	5.6.2 - Parameters with DataProviders
+
+	A Data Provider is a method on your class that returns an array of array of objects.  This method is annotated with @DataProvider:
+	A @Test method specifies its Data Provider with the dataProvider attribute.  This name must correspond to a method on the same class annotated with @DataProvider(name="...") with a matching name.
+
+
+5.7 - Dependencies
+	Hard dependencies
+	Soft dependencies
+
+
+5.9 - Class level annotations
+	The effect of a class level @Test annotation is to make all the public methods of this class to become test methods even if they are not annotated. 
+	You can still repeat the @Test annotation on a method if you want to add certain attributes.
+
+
+5.10 - Ignoring tests
+	TestNG lets you ignore all the @Test methods :
+	In a class (or)
+	In a particular package (or)
+	In a package and all of its child packages
+
+
+5.11 - Parallelism and time-outs
+
+	5.11.1 - Parallel suites - Each of these suites to be run in a separate thread.
+	5.11.2 - Parallel tests, classes and methods
+
+		parallel="methods": TestNG will run all your test methods in separate threads. Dependent methods will also run in separate threads but they will respect the order that you specified
+		parallel="tests": TestNG will run all the methods in the same <test> tag in the same thread, but each <test> tag will be in a separate thread. This allows you to group all your classes that are not thread safe(classes who Class object are not locked) in the same <test> and guarantee they will all run in the same thread 
+		parallel="classes": TestNG will run all the methods in the same class in the same thread, but each class will be run in a separate thread.
+		parallel="instances": TestNG will run all the methods in the same instance in the same thread, but two methods on two different instances will be running in different threads.
+	
+		Additionally, the attribute thread-count allows you to specify how many threads should be allocated for this execution.
+
+
+
+6 - Test results
+
+
