@@ -1,5 +1,8 @@
+https://www.browserstack.com/guide/log4j-in-selenium
+https://javadoc.io/doc/org.testng/testng/latest/org/testng/package-tree.html
 https://testng.org/doc/documentation-main.html
 https://testng.org/doc/index.html
+
 
 1 - Introduction
 
@@ -127,4 +130,38 @@ Groups are specified in your testng.xml file and can be found either under the <
 
 6 - Test results
 
+	A test is considered successful if it completed without throwing any exception or if  it threw an exception that was expected
 
+6.2 - Logging and results 
+		
+	The results of the test run are created in a file called index.html in the directory specified when launching SuiteRunner.
+
+The Log4j logging framework comprises the following components:
+
+	Logger
+	Appenders
+	Layout
+
+Logger :-
+	1. Logger Class -
+
+	2. Log Levels - 
+			ALL
+			ERROR
+			WARN
+			DEBUG
+			INFO
+			FATAL
+	
+	
+Appenders :- 
+	1. FileAppender 
+	2. RollingFileAppender 
+	3. DailyRollingFileAppender 
+	4. ConsoleAppender 
+
+
+Layout :- 
+	1. Pattern Layout
+	2. HTML Layout
+	3. XML Layout 
