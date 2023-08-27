@@ -11,7 +11,7 @@ import org.testng.annotations.Test;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 
-// This is POM without page factory
+// POM without page factory and with testng
 public class LoginSauceDemo {
 
     WebDriver driver;

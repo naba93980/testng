@@ -1,0 +1,5 @@
+You a testng test in 3 levels 
+
+	1. at class level by running a particular class 
+	2. at suite level by running a particular testng.xml
+	3. at project level by using surefire plugin - it automatically runs all the xml files in the project
