@@ -18,7 +18,7 @@ public class LoginSauceDemo {
 
     @BeforeTest
     void beforeTest(){
-        // WebDriverManager.chromedriver().setup();
+        WebDriverManager.chromedriver().setup();
         driver=new ChromeDriver();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.get("https://www.saucedemo.com/");
